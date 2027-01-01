@@ -1,0 +1,19 @@
+[package]
+name = "shine-gui"
+version = "0.0.1"
+edition = "2024"
+rust-version = "1.89"
+license = "MIT OR Apache-2.0"
+description = "A small, composable native GUI framework for Rust"
+repository = "https://github.com/tokhirceo/ShineGUI"
+readme = "README.md"
+keywords = ["gui", "widgets", "desktop", "native", "framework"]
+categories = ["gui", "rendering"]
+
+exclude = ["AGENTS.md", "Cargo.lock", "examples/task-manager/**", "scripts/**"]
+
+[dependencies]
+cosmic-text = { version = "0.19.0", default-features = false, features = ["std", "swash"] }
+softbuffer = { version = "0.4.8", default-features = false, features = ["x11", "x11-dlopen", "wayland", "wayland-dlopen"] }
+tiny-skia = { version = "0.12.0", default-features = false, features = ["std"] }
+winit = { version = "0.30.12", default-features = false, features = ["rwh_06", "x11", "wayland", "wayland-dlopen"] }

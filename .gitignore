@@ -1,0 +1,34 @@
+# Rust build output
+target/
+# Cargo.lock is intentionally retained for repeatable local development.
+
+# Per-user editor state
+/.vscode/settings.json
+/.vscode/launch.json
+/.vscode/tasks.json
+.idea/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files, logs, and drafts
+*.tmp
+*.bak
+*.swp
+*.log
+*.tmp.md
+*.draft.md
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Archives are not source assets for this repository
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz

@@ -1,0 +1,18 @@
+[package]
+name = "task-management"
+version = "0.1.0"
+edition = "2024"
+description = "Offline desktop task manager built with SHINE GUI and SQLite"
+
+[dependencies]
+shine = { package = "shine-gui", path = "../.." }
+rusqlite = { version = "0.32", features = ["bundled", "backup"] }
+
+[profile.dev]
+debug = false
+
+[profile.dev.package."*"]
+opt-level = 1
+
+# This example is its own package: keep it out of any enclosing workspace.
+[workspace]
